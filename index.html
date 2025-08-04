@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Course Notes Download</title>
+  <link rel="stylesheet" href="style.css">
+
+  <script>
+    function toggleMenu() {
+      const menu = document.getElementById("menu");
+      menu.style.display = menu.style.display === "block" ? "none" : "block";
+    }
+  
+    // Optional: close menu when clicking outside
+    window.onclick = function(event) {
+      const menu = document.getElementById("menu");
+      if (!event.target.matches('.menu-button')) {
+        menu.style.display = "none";
+      }
+    }
+  </script>
+  
+</head>
+<body>
+<!--
+ Header with photo and contact 
+<div class="header">
+  <img src="pic/self.jpg" alt="Your Photo">
+  <div class="contact-info">
+    <h2>Chitaranjan Padhan</h2>
+    <p>Email: chitaranjan@example.com</p>
+    <p>Phone: +91-9876543210</p>
+  </div>
+</div> 
+
+-->
+<!--Head with phota And Tuggle menu -->
+<div class="header">
+  <img src="pic/self.jpg" alt="Your Photo">
+  <div class="contact-info">
+    <h3>Chitaranjan Padhan</h3>
+    <p>Email:chitu.official01.com</p>
+    <p>Phone:</p>
+  </div>
+  <div class="menu-wrapper">
+    <div class="menu-button" onclick="toggleMenu()">☰</div>
+    <div id="menu" class="dropdown-menu">
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+      <a href="#">Help</a>
+    </div>
+  </div>
+</div>
+
+<!--Tuggle menu for logo
+
+
+<div class="menu-wrapper">
+  <div class="menu-button" onclick="toggleMenu()">☰</div>
+  <div id="menu" class="dropdown-menu">
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+    <a href="#">Help</a>
+  </div>
+</div>
+-->
+
+<!--</h1>ChituBytes</h1> -->
+<div class="chitubyte-banner">
+  <img src="pic/ChituBytes.png" alt="Chitubyte Logo" class="logo-img">
+  <h1 class="chitubyte-text">ChituBytes</h1>
+</div>
+
+<br><br>
+<!-- LOGO BUTTONS -->
+<div class="logo-buttons">
+  <a href="#c"><img src="pic/iconC.png" alt="C Programming" title="C Programming"></a>
+  <a href="#java"><img src="pic/iconJAVA.png" alt="Java" title="Java"></a>
+  <a href="#python"><img src="pic/iconPY.png" alt="Python" title="Python"></a>
+  <a href="#html"><img src="pic/iconHTML.png" alt="HTML" title="HTML"></a>
+  <a href="#css"><img src="pic/iconCSS.png" alt="CSS" title="CSS"></a>
+</div>
+
+<!-- COURSE SECTIONS -->
+<div class="course" id="c">
+  <h2>C Programming</h2>
+  <ul>
+    <li><a href="pdf/C/Chapter 1.pdf" class="download" download>Chapter 1: Characters in C</a></li>
+    <li><a href="c-operators.pdf" class="download" download>Chapter 2: Operators in C</a></li>
+  </ul>
+</div>
+
+<div class="course" id="java">
+  <h2>Java</h2>
+  <ul>
+    <li><a href="java-oop.pdf" class="download" download>Chapter 1: OOP Concepts</a></li>
+    <li><a href="java-exceptions.pdf" class="download" download>Chapter 2: Exception Handling</a></li>
+  </ul>
+</div>
+
+<div class="course" id="python">
+  <h2>Python</h2>
+  <ul>
+    <li><a href="python-basics.pdf" class="download" download>Chapter 1: Python Basics</a></li>
+    <li><a href="python-loops.pdf" class="download" download>Chapter 2: Loops</a></li>
+  </ul>
+</div>
+
+<div class="course" id="html">
+  <h2>HTML</h2>
+  <ul>
+    <li><a href="html-tags.pdf" class="download" download>Chapter 1: Tags</a></li>
+    <li><a href="html-forms.pdf" class="download" download>Chapter 2: Forms</a></li>
+  </ul>
+</div>
+
+<div class="course" id="css">
+  <h2>CSS</h2>
+  <ul>
+    <li><a href="css-selectors.pdf" class="download" download>Chapter 1: Selectors</a></li>
+    <li><a href="css-box-model.pdf" class="download" download>Chapter 2: Box Model</a></li>
+  </ul>
+</div>
+
+</body>
+</html>
